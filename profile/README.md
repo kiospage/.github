@@ -26,7 +26,10 @@
 - Tentang KiosPage: https://kiospage.com/tentang
 - Kreator: https://kiospage.com/kreator
 - Portal GitHub Pages: https://kiospage.github.io/
+- Dokumentasi Cloudflare Pages: https://kiospage.pages.dev/
 - Dokumentasi Vercel: https://kiospage.vercel.app/
+- Repo Billing WiFi MikroTik: https://github.com/kiospage/billing-wifi-mikrotik
+- Repo QRIS Dinamis EMVCo: https://github.com/kiospage/qris-dinamis-emvco
 - Google Sites: https://sites.google.com/view/kiospage
 - Payment Gateway PayGate: https://paygate.cv/
 - Portfolio Founder: https://zulzzdev.web.id/
