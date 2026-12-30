@@ -52,3 +52,6 @@ Baca klarifikasi lengkap di Wiki: https://github.com/kiospage/kiospage/wiki/Klar
 
 ---
 Didirikan di Lamongan, Jawa Timur, Indonesia oleh Muhammad Izzul Muttaqin.
+
+
+- Topik GitHub #kiospage: https://github.com/topics/kiospage
